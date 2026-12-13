@@ -1250,7 +1250,7 @@ A.hdel=b=>{S.history=S.history.filter(h=>h.id!==b.dataset.h);save();render()};
 const TEAM=[ // name, student id, photo, focal point
  ['Nguyễn Kim Chi','25042374','chi','40% 35%','Kiểm thử & thuyết trình'],['Nguyễn Thị Thuỳ Dung','25041587','dung','50% 45%','Nội dung & truyền thông'],
  ['Đình Phương Hằng','25042412','hang','50% 28%','Trưởng nhóm, quản lý dự án'],['Trần Thị Ngọc Khanh','25041402','khanh','70% 40%','Nghiên cứu người dùng'],
- ['Đinh Phương Linh','25042463','linh','38% 58%','Thiết kế giao diện UI/UX'],['Đào Nhật Nam','25040900','nam','50% 45%','Dữ liệu tủ đồ & hình ảnh'],['Đặng Thu Trang','25041140','trang','58% 50%','Lập trình front-end']];
+ ['Đinh Phương Linh','25042463','linh','38% 58%','Thiết kế giao diện UI/UX'],['Nguyễn Phương Linh','25040811','plinh','35% 50%','Tài liệu & báo cáo dự án'],['Đào Nhật Nam','25040900','nam','50% 45%','Dữ liệu tủ đồ & hình ảnh'],['Đặng Thu Trang','25041140','trang','58% 50%','Lập trình front-end']];
 const FEAT=[['Tủ đồ số','Chụp hoặc tải ảnh từng món, phân loại theo danh mục, chất liệu, độ dày và màu sắc. Mỗi món tự có mức giữ ấm và khoảng nhiệt độ phù hợp.'],
  ['Chọn đồ bằng cách vuốt','Lướt qua từng món trên một chiếc giá treo, chọn hoặc bỏ qua chỉ với một cú vuốt. Bộ đồ được chấm điểm ngay khi bạn phối.'],
  ['Trợ lý thời tiết','Đọc nhiệt độ cảm nhận, mưa, gió và UV ở nơi bạn đang ở, rồi đề xuất bộ đồ hợp với thời tiết, phong cách và hoàn cảnh.'],
@@ -1327,7 +1327,7 @@ function vAbout(){
   ${sec('ab-partners','Nguồn dữ liệu & đối tác',`<div class="ab-logos" data-rv><b>Open-Meteo</b><b>Pexels</b><b>Google Fonts</b></div><p class="ab-p" data-rv>Mặc Gì đang kết nối với các câu lạc bộ sinh viên và cửa hàng thời trang nhỏ quanh khu vực Cầu Giấy để đưa thêm bộ sưu tập thật vào Kho phối.</p>`)}
   <section class="ab-sec" id="ab-team" style="display:block"><div class="ab-k" data-rv="fade">${num()} — Đội ngũ phát triển</div>
     <h2 class="ab-h" data-rv style="margin-top:22px">Những người <em>xây dựng Mặc Gì.</em></h2>
-    <p class="ab-p" data-rv>Nhóm phát triển gồm 7 sinh viên Trường Đại học Ngoại ngữ – ĐHQGHN, cùng làm Mặc Gì từ ý tưởng, thiết kế, dữ liệu đến lập trình.</p>
+    <p class="ab-p" data-rv>Nhóm phát triển gồm 8 sinh viên Trường Đại học Ngoại ngữ – ĐHQGHN, cùng làm Mặc Gì từ ý tưởng, thiết kế, dữ liệu đến lập trình.</p>
     <div class="team">${TEAM.map(([n,id,f,pos,role],i)=>`<figure class="mem"><div class="ph" data-rv="img" style="--d:${(i%4)*.09}s"><img src="img/team/${f}.webp" alt="${esc(n)}" style="object-position:${pos}" loading="lazy" draggable="false"></div>
       <figcaption data-rv style="--d:${(i%4)*.09+.2}s"><b>${esc(n)}</b><span>MSSV ${id}</span><span style="letter-spacing:0;margin-top:6px">${role}</span></figcaption></figure>`).join('')}</div></section>
   ${sec('ab-faq','Câu hỏi thường gặp',`<div class="ab-faq">${FAQ.map(([q,a],i)=>`<details data-rv style="--d:${i*.05}s"><summary>${q}</summary><p>${a}</p></details>`).join('')}</div>`)}
